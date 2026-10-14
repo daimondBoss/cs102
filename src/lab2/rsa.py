@@ -36,7 +36,7 @@ def multiplicative_inverse(e: int, phi: int) -> int:
     >>> multiplicative_inverse(7, 40)
     23
     """
-    def extended_gcd(aa: int, bb: int) -> Tuple[int, int, int]:
+    def extended_gcd(aa: int, bb: int) -> tp.Tuple[int, int, int]:
         if aa == 0:
             return bb, 0, 1
         else:
