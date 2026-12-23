@@ -2,9 +2,9 @@ from pathlib import Path
 import sys
 import unittest
 
-LAB5_SRC = Path(__file__).resolve().parents[2] / "src" / "lab5"
-if str(LAB5_SRC) not in sys.path:
-    sys.path.insert(0, str(LAB5_SRC))
+LAB4_SRC = Path(__file__).resolve().parents[2] / "src" / "lab4"
+if str(LAB4_SRC) not in sys.path:
+    sys.path.insert(0, str(LAB4_SRC))
 
 
 from sokol_recommender import (
